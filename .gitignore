@@ -16,11 +16,13 @@ npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
 
-# Office / Word Temporary Lock Files
+# Office / Word / Draw.io Temporary Lock & Backup Files
 ~$*.docx
 ~$*.xlsx
 ~$*.pptx
 *.tmp
+*.bkp
+.$*
 
 # OS & Editor Files
 .DS_Store
